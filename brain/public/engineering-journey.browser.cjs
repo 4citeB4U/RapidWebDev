@@ -54,7 +54,9 @@ const {chromium}=require('playwright');
   assert.ok(first.sources>0);
   assert.ok(first.speechRequests>0);
   await page.locator('#typeMessage summary').click();
-  await page.locator('#agentInput').fill('continue');
+  // Current voice command grammar reserves 'continue' for resuming speech.
+  // 'next chapter' advances the same narrative, preserving the real second-turn assertion.
+  await page.locator('#agentInput').fill('next chapter');
   await page.locator('#agentSend').click();
   await page.waitForFunction(()=>document.querySelector('#agentText')?.textContent?.includes('The work did not arrive fully formed'),null,{timeout:10000});
   const second=await page.evaluate(()=>({mode:document.querySelector('#micBtn').dataset.mode,speechRequests:globalThis.__voiceEvents.filter(x=>x.type==='speech.request').length}));
