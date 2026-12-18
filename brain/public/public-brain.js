@@ -81,7 +81,7 @@ function categoryFor(x){
  if(x.core_scope==="CORE"||x.core_priority)return "cat::core";
  if(x.core_scope==="DIRECT")return "cat::products";
  if(x.core_scope==="OPTIONAL")return "cat::other";
- return categoryDefs.filter(c=>c.id!=="cat::core").find(c=>c.groups.includes(g))?.id||"cat::other";
+ return categoryDefs.find(c=>c.groups.includes(g))?.id||"cat::other";
 }
 function setWorldTransform(){world.style.setProperty("--graph-inverse",String(1/scale));world.style.transform=`translate(calc(-50% + ${panX}px),calc(-50% + ${panY}px)) scale(${scale})`;window.__leewayGraphCamera={z:scale/4}}
 function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
@@ -262,7 +262,7 @@ function buildLayout(filter=""){
  positions.clear();positions.set("center",{x:700,y:425});
  const q=filter.toLowerCase();
  if(activeCategory||q){
-  const members=items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||(x.label+" "+(x.summary||"")+" "+groupFor(x)).toLowerCase().includes(q)));
+  const members=items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||globalThis.LeeWayProjectEvidence.searchText(x).includes(q)));
   const rings=Math.max(1,Math.ceil(members.length/14));
   members.forEach((x,i)=>{const ring=Math.floor(i/14),slot=i%14,count=Math.min(14,members.length-ring*14),radius=185+ring*92,angle=-Math.PI/2+(Math.PI*2)*(slot/Math.max(1,count));positions.set(x.id,{x:700+Math.cos(angle)*radius,y:425+Math.sin(angle)*radius})});
  }else{
@@ -289,7 +289,7 @@ function renderNodes(filter=""){
  if(!activeCategory&&!q){
   categoryDefs.forEach(c=>nodesEl.appendChild(nodeButton({id:c.id,label:c.label,sub:`${items.filter(x=>categoryFor(x)===c.id).length} items`,type:"category",zone:c.id==="cat::evidence"?"#4de0cf":"#62a8ff"})));
  }else{
-  items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||(x.label+" "+(x.summary||"")+" "+groupFor(x)).toLowerCase().includes(q))).forEach(x=>nodesEl.appendChild(nodeButton({id:x.id,label:x.label,sub:groupFor(x),type:x.kind==="evidence"?"project evidence":"project"})));
+  items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||globalThis.LeeWayProjectEvidence.searchText(x).includes(q))).forEach(x=>nodesEl.appendChild(nodeButton({id:x.id,label:x.label,sub:groupFor(x),type:x.kind==="evidence"?"project evidence":"project"})));
  }
 }
 function rawNarrationFor(x){
@@ -375,7 +375,7 @@ function selectItem(id,open=false){
  hud.classList.remove("hidden");if(open){silenceSpeechOnly();openWorkspace(activeItem,activeItem.kind==="evidence"?"evidence":"overview");}
 }
 function renderCarousel(filter=""){
- const q=filter.toLowerCase(),rows=items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||(x.label+" "+(x.summary||"")+" "+groupFor(x)).toLowerCase().includes(q)));track.innerHTML="";
+ const q=filter.toLowerCase(),rows=items.filter(x=>(!activeCategory||categoryFor(x)===activeCategory)&&(!q||globalThis.LeeWayProjectEvidence.searchText(x).includes(q)));track.innerHTML="";
  rows.forEach(x=>{const b=document.createElement("button");b.className="projectCard"+(selected===x.id?" active":"");b.innerHTML=`<div class="cardTop"><span class="cardType">${esc(x.kind==="evidence"?x.type:"PROJECT")}</span><span class="cardEvidence">${esc(x.evidence_state||"")}</span></div><h3>${esc(x.label)}</h3><p>${esc(x.summary||"")}</p>`;b.onclick=()=>selectItem(x.id,true);track.appendChild(b)});qs("#carouselCount").textContent=`${rows.length} items`;
 }
 function rebuildUniverse(){const q=search.value.trim();buildLayout(q);renderEdges(q);renderNodes(q);renderCarousel(q);fit()}
@@ -389,7 +389,7 @@ async function previewFile(f,host){host.innerHTML=`<div class="filePreviewInner"
 function relevantEvidence(x){
  if(x.kind==="evidence")return [x];
  // Evidence must have an exact project/repository binding, never an overlapping keyword.
- const attached=evidence.filter(e=>e.project_id===x.id||(x.repo_name&&e.repo_name===x.repo_name));
+ const attached=globalThis.LeeWayProjectEvidence.attached(evidence,x);
  const source=globalThis.LeeWayCorePortfolio?.evidenceFor(x)||[];
  const seen=new Set();
  return [...source,...attached].filter(e=>{const key=e.url||e.id;if(!key||seen.has(key))return false;seen.add(key);return true;});
@@ -423,6 +423,10 @@ function openEvidenceDetail(e,d){
  const citedType=e.type||'Evidence reference';
  if(["Source Code","CI History","Configured Website"].includes(citedType)&&e.url){
   workspaceBody.innerHTML=`<section class="workspacePanel"><h3>${esc(citedType)}</h3><p>${esc(e.summary||e.claim||"Linked public source. This is not physical execution evidence.")}</p><p>Current claim: ${esc(e.claim||e.evidence_state||"SOURCE ONLY")}</p><div class="hudButtons"><a class="workspaceAction" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Open original reference</a></div></section>`;
+  return;
+ }
+ if(citedType==="Engineering History"&&typeof e.url==="string"&&/^\/leeway-brain\/evidence\/creator-journey\/[a-z0-9-]+\.html$/.test(e.url)){
+  workspaceBody.innerHTML=`<section class="workspacePanel"><h3>${esc(e.evidence_group||"Engineering history")}</h3><p>${esc(e.summary||"")}</p><p>${esc(e.claim_boundary||"Source documentation only.")}</p><div class="hudButtons"><a class="workspaceAction" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Open full exhibit</a></div></section><iframe class="liveFrame" src="${esc(e.url)}" title="${esc(e.label)}" sandbox="allow-popups allow-popups-to-escape-sandbox" loading="lazy"></iframe>`;
   return;
  }
  if(d){
@@ -840,7 +844,9 @@ qs("#stage").addEventListener("pointercancel",e=>{dragging=false;endGraphTouch(e
 
 function materializeProjects(source,overrides){
  const om=new Map((overrides.overrides||[]).map(x=>[x.repo_name,x]));
- const rows=(source||[]).map(r=>{const ov=om.get(r.name)||{};return {id:"repo::"+r.name,repo_name:r.name,label:ov.label||cleanName(r.name),summary:ov.summary||r.description||"Public GitHub project by Leonard Lee / LeeWay Industries.",group:ov.group||classifyRepo(r),repo_url:r.html_url||`https://github.com/4citeB4U/${r.name}`,live_url:liveUrlFor(r,ov),evidence_state:ov.evidence_state||(upstreamRepos.has(r.name)?"UPSTREAM REFERENCE":"PUBLIC SOURCE"),default_branch:r.default_branch||"main",language:r.language,size:r.size,created_at:r.created_at,updated_at:r.updated_at,kind:"project"}});
+ const known=new Map((overrides.curated_public_projects||[]).filter(r=>r.private===false).map(r=>[r.name,r]));
+ (source||[]).forEach(r=>known.set(r.name,r));
+ const rows=[...known.values()].map(r=>{const ov=om.get(r.name)||{};return {id:"repo::"+r.name,repo_name:r.name,label:ov.label||cleanName(r.name),summary:ov.summary||r.description||"Public GitHub project by Leonard Lee / LeeWay Industries.",group:ov.group||classifyRepo(r),repo_url:r.html_url||`https://github.com/4citeB4U/${r.name}`,live_url:liveUrlFor(r,ov),evidence_state:ov.evidence_state||(upstreamRepos.has(r.name)?"UPSTREAM REFERENCE":"PUBLIC SOURCE"),default_branch:r.default_branch||"main",language:r.language,size:r.size,created_at:r.created_at,updated_at:r.updated_at,kind:"project"}});
  (overrides.estate_only||[]).forEach(x=>rows.push({...x,kind:"project",repo_name:null,repo_url:null,live_url:null}));
  return rows;
 }
@@ -867,7 +873,7 @@ async function boot(){
  try{await globalThis.LeeWayCorePortfolio?.load();}catch(error){console.warn('LeeWay core reconciliation unavailable:',error.message);}
  agentPersona=persona;
  decks=visuals.decks||[];
- evidence=(estate.evidence||[]).filter(x=>x.file).map(x=>({id:"evidence::"+x.id,label:x.title,summary:x.summary,group:"Evidence",type:x.type,url:"/leeway-brain/"+String(x.file).replace(/^\/+/, ""),date:x.date,evidence_state:"PUBLIC REFERENCE",kind:"evidence"}));
+ evidence=globalThis.LeeWayProjectEvidence.materialize(estate.evidence);
  decks.forEach(d=>{if(!evidence.some(e=>e.label===d.title))evidence.push({id:d.id,label:d.title,summary:"Visual PowerPoint evidence from the LeeWay research archive.",group:"Evidence",type:"PowerPoint",url:d.pptx,evidence_state:"PUBLIC REFERENCE",kind:"evidence"})});
  const fallbackSource=(fallback.projects||[]).map(x=>({name:x.repo_name||x.label,description:x.summary,html_url:x.repo,homepage:x.url,has_pages:!!x.url,default_branch:"main",language:null,size:null,created_at:null,updated_at:null}));
  const durable=(generated.repositories||[]).length?generated.repositories:fallbackSource;
