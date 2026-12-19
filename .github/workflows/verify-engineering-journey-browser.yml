@@ -27,7 +27,8 @@ permissions:
   contents: read
 jobs:
   structural-chromium:
-    runs-on: ubuntu-latest
+    # Playwright 1.55.0 supports Ubuntu 24.04; latest now selects unsupported 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
