@@ -399,9 +399,10 @@
       "date": "2026-12-18",
       "group": "Governance",
       "file": "evidence/creator-journey/standards.html",
-      "summary": "The June governance presentations and August architecture standard show the evolution from governance concepts to formal authority, Harnesses, kernels and independent evidence.",
+      "summary": "The June governance presentations, August architecture standard and public Security Matrix source show the evolution from governance concepts to formal authority, permission relationships and guarded provider admission.",
       "project_ids": [
-        "repo::LeeWay-Standards"
+        "repo::LeeWay-Standards",
+        "repo::Leeway-Runtime-Fabric"
       ],
       "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
       "source_refs": [
@@ -432,10 +433,24 @@
           "path": "leeway-brain/data/estate-index.json",
           "blob_sha": "88def4c22445606d68fbc14f529550bedb1f5511",
           "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-brain/data/estate-index.json"
+        },
+        {
+          "repository": "4citeB4U/Leeway-Runtime-Fabric",
+          "revision": "79dbf6ee6ed82c6fa2a95aaa6c1e2d39c435cb5f",
+          "path": "standards/src/core/lee-prime/AuthorityMatrix.ts",
+          "blob_sha": "95cc61674cb87c512f073506cea8fb3b0e713086",
+          "url": "https://github.com/4citeB4U/Leeway-Runtime-Fabric/blob/79dbf6ee6ed82c6fa2a95aaa6c1e2d39c435cb5f/standards/src/core/lee-prime/AuthorityMatrix.ts"
+        },
+        {
+          "repository": "4citeB4U/Leeway-Runtime-Fabric",
+          "revision": "79dbf6ee6ed82c6fa2a95aaa6c1e2d39c435cb5f",
+          "path": "provider-fabric/provider-security-policy.json",
+          "blob_sha": "d88651a7105476d4d293d580271fe30e5478a1ec",
+          "url": "https://github.com/4citeB4U/Leeway-Runtime-Fabric/blob/79dbf6ee6ed82c6fa2a95aaa6c1e2d39c435cb5f/provider-fabric/provider-security-policy.json"
         }
       ],
       "historical_period": "2026-06 to 2026-12",
-      "claim_boundary": "Canonical source documentation; not a claim that every implementation enforces every law."
+      "claim_boundary": "Canonical source documentation and a bounded Security Matrix checkpoint; live binding and production security acceptance remain unverified."
     },
     {
       "id": "creator-history-formula-thesis",
