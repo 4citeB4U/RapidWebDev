@@ -249,14 +249,16 @@
       "role": "Durable state and storage",
       "why": "Maintains governed durable data and replaceable storage compartments under the existing runtime authority.",
       "sourceUrl": "https://github.com/4citeB4U/LeeWay-Continuum",
-      "verification": "PUBLIC_SOURCE_ONLY"
+      "verification": "PUBLIC_SOURCE_ONLY",
+      "group": "Runtime"
     },
     {
       "name": "Receipt-Authority",
       "role": "Evidence custody",
       "why": "Preserves the original receipts and source/evidence custody without fabricating acceptance.",
       "sourceUrl": "https://github.com/4citeB4U/Receipt-Authority",
-      "verification": "PUBLIC_SOURCE_ONLY"
+      "verification": "PUBLIC_SOURCE_ONLY",
+      "group": "Governance"
     },
     {
       "name": "leeway-ecosystemv2.14",

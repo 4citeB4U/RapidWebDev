@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - "brain/public/public-brain.js"
+      - "brain/public/project-evidence.js"
       - "brain/public/machine-consciousness-public.js"
       - "brain/public/voice-fabric-session.js"
       - "brain/public/browser-listener.js"
@@ -36,7 +37,8 @@ jobs:
               && printf '%s' "$body" | grep -q 'browser-listener.js?v=20261109-iphone2' \
               && printf '%s' "$body" | grep -q 'voice-fabric-session.js?v=20261109-stream3' \
               && printf '%s' "$body" | grep -q 'voice-controller.js?v=20261109-leeway1' \
-              && printf '%s' "$body" | grep -q 'public-brain.js?v=20261109-conversation1' \
+              && printf '%s' "$body" | grep -q 'public-brain.js?v=20261218-history1' \
+              && printf '%s' "$body" | grep -q 'project-evidence.js?v=20261218-history1' \
               && printf '%s' "$body" | grep -q 'id="agentThreadSelect"' \
               && printf '%s' "$body" | grep -q 'id="agentNewSide"' \
               && printf '%s' "$body" | grep -q 'id="agentVoiceSelect"' \
@@ -48,7 +50,7 @@ jobs:
             sleep 10
           done
           test "$ok" -eq 1
-          printf '%s\n' '{"live_url":"https://4citeb4u.github.io/RapidWebDev/","served_thread_workplane":true,"served_machine_consciousness":true,"served_voice_fabric_session":true,"served_thread_controls":true,"acoustic_test":"NOT_PERFORMED"}' > live-smoke.json
+          printf '%s\n' '{"live_url":"https://4citeb4u.github.io/RapidWebDev/","served_thread_workplane":true,"served_machine_consciousness":true,"served_voice_fabric_session":true,"served_thread_controls":true,"served_project_evidence_script":true,"acoustic_test":"NOT_PERFORMED"}' > live-smoke.json
       - name: Upload live smoke evidence
         uses: actions/upload-artifact@v4
         with:

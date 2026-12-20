@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from "node:fs";
+import "./verify-creator-history.mjs";
 
 const storyPath="leeway-story.html";
 const manifestPath="leeway-application.manifest.json";

@@ -1,0 +1,54 @@
+# LEEWAY HEADER — DO NOT REMOVE
+# REGION: LEEWAY.RAPIDWEBDEV.GOVERNANCE
+# TAG: LEEWAY.RAPIDWEBDEV.DOCUMENTATION_GOVERNANCE
+# 5WH:
+# WHAT = Enforce the required governance status for source-grounded Digital Brain history.
+# WHY = Prevent publication when original evidence is lost, project placement is invalid, or runtime claims outrun proof.
+# WHO = Creator-authorized RapidWebDev contributors under LeeWay Standards.
+# WHERE = .github/workflows/leeway-documentation-governance.yml.
+# WHEN = 2026-12-19.
+# HOW = Run the checked-in documentary and transitional-story verification against the exact pull-request source.
+# LICENSE = Existing repository terms unchanged; no new license asserted.
+name: LeeWay Documentation Governance
+
+on:
+  pull_request:
+    paths:
+      - "index.html"
+      - "leeway-story.html"
+      - "brain/project-overrides.json"
+      - "brain/public/**"
+      - "leeway-brain/data/estate-index.json"
+      - "leeway-brain/evidence/creator-journey/**"
+      - "scripts/verify-creator-history.mjs"
+      - "scripts/verify-leeway-story.mjs"
+      - ".github/workflows/leeway-documentation-governance.yml"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "leeway-story.html"
+      - "brain/project-overrides.json"
+      - "brain/public/**"
+      - "leeway-brain/data/estate-index.json"
+      - "leeway-brain/evidence/creator-journey/**"
+      - "scripts/verify-creator-history.mjs"
+      - "scripts/verify-leeway-story.mjs"
+      - ".github/workflows/leeway-documentation-governance.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  governance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify documentary custody, exact project placement and claim boundaries
+        run: |
+          node scripts/verify-creator-history.mjs
+          node scripts/verify-leeway-story.mjs

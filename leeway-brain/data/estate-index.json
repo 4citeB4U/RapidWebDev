@@ -303,6 +303,794 @@
       "group": "Scientific Research",
       "file": "evidence/machine-consciousness-mc-g9-summary.html",
       "summary": "Public-safe evidence summary for Formula-native Machine Consciousness MC-G9. Host-grounded testing measured 98.9% fewer full skill-document loads, 98.9% lower skill payload, 76.3% lower wall time and 65.5% lower CPU time in the bounded skill-loading experiment; Formula regression remained PASS. Claim boundaries and source hashes are included in the evidence page."
+    },
+    {
+      "id": "creator-history-index",
+      "title": "How Leonard Lee created LeeWay — engineering history",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Professional",
+      "file": "evidence/creator-journey/index.html",
+      "summary": "Explore 21 source-grounded chapters, from the original artist platform through mathematics, governance, Agent Lee, the LeeWay matrices, recovery and final production direction.",
+      "project_ids": [
+        "repo::RapidWebDev",
+        "repo::LeeWay-Standards",
+        "repo::Leeway-formula-live"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "historical_period": "2025–2026",
+      "claim_boundary": "Public documentation and evidence reference; not a production qualification."
+    },
+    {
+      "id": "creator-history-origins",
+      "title": "The Creator’s origin: an artist platform becomes an ecosystem",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Business / Web",
+      "file": "evidence/creator-journey/origins.html",
+      "summary": "The original Rapid Web Develop artist platform and the later universal engineering directive document the move from digital ownership toward reusable governed architecture.",
+      "project_ids": [
+        "repo::RapidWebDev",
+        "repo::RapidWebDevelopLLCInvestorPitchDeck"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "brain/project-catalog.json",
+          "blob_sha": "8d5db54f165f86d494151b26e5546f056e9fc65b",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/brain/project-catalog.json"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-story.html",
+          "blob_sha": "daebf47f5b445099d12238e957f5dce761100a77",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-story.html"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDevelopLLCInvestorPitchDeck",
+          "revision": "8cb0754dfba8840c4b84b7c2cb072e72214c71fe",
+          "path": "README.md",
+          "blob_sha": "319340dc7bb824748226082e4998626023f49ce9",
+          "url": "https://github.com/4citeB4U/RapidWebDevelopLLCInvestorPitchDeck/blob/8cb0754dfba8840c4b84b7c2cb072e72214c71fe/README.md"
+        }
+      ],
+      "historical_period": "2025–2026",
+      "claim_boundary": "Historical source and design lineage; no customer, revenue, or operational claims."
+    },
+    {
+      "id": "creator-history-agent-lineage",
+      "title": "Agent Lee: from persona and UI to governed identity",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Agentic Systems",
+      "file": "evidence/creator-journey/agent-lineage.html",
+      "summary": "April 2026 source documents the earlier persona, sovereign execution cycle and diagnostic interface; the later Machine Consciousness separates identity from orchestration.",
+      "project_ids": [
+        "repo::Agent-Lee-The-Sum-of-All-Systems",
+        "repo::Machine-Consciousness"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Agent-Lee-The-Sum-of-All-Systems",
+          "revision": "1dca5d0b11226b7aabc0c9749f5d2273685010fa",
+          "path": "README.md",
+          "blob_sha": "d7bf199a0f02c49d31ba6a4d8458172320559824",
+          "url": "https://github.com/4citeB4U/Agent-Lee-The-Sum-of-All-Systems/blob/1dca5d0b11226b7aabc0c9749f5d2273685010fa/README.md"
+        },
+        {
+          "repository": "4citeB4U/Machine-Consciousness",
+          "revision": "0758209430495d142b1e64ee6db1ba77376b46a6",
+          "path": "README.md",
+          "blob_sha": "9bfed07beb9846e93a7e120d83b83e3bd3965dcf",
+          "url": "https://github.com/4citeB4U/Machine-Consciousness/blob/0758209430495d142b1e64ee6db1ba77376b46a6/README.md"
+        }
+      ],
+      "historical_period": "2026-04-22",
+      "claim_boundary": "Earlier source claims and current architecture; public voice and production inference not qualified by this record."
+    },
+    {
+      "id": "creator-history-standards",
+      "title": "LeeWay Standards: governance becomes engineering law",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Governance",
+      "file": "evidence/creator-journey/standards.html",
+      "summary": "The June governance presentations and August architecture standard show the evolution from governance concepts to formal authority, Harnesses, kernels and independent evidence.",
+      "project_ids": [
+        "repo::LeeWay-Standards"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "README.md",
+          "blob_sha": "4ded283a6ae2e17eb730884812f0b1e9c5aebb09",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "standards/leeway-ecosystem-authority.v1.json",
+          "blob_sha": "aa58d8c87096ac77e46eca2c5aa90962d3a8b66d",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/standards/leeway-ecosystem-authority.v1.json"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-brain/data/estate-index.json",
+          "blob_sha": "88def4c22445606d68fbc14f529550bedb1f5511",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-brain/data/estate-index.json"
+        }
+      ],
+      "historical_period": "2026-06 to 2026-12",
+      "claim_boundary": "Canonical source documentation; not a claim that every implementation enforces every law."
+    },
+    {
+      "id": "creator-history-formula-thesis",
+      "title": "LeeWay Formula: the mathematical origin and design thesis",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Scientific Research",
+      "file": "evidence/creator-journey/formula-thesis.html",
+      "summary": "Leonard Lee’s Formula addresses fragmented decisions, memory, hardware, storage and verification by representing state mathematically and minimizing unnecessary work under truth and governance constraints.",
+      "project_ids": [
+        "repo::Leeway-formula-live"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "README.md",
+          "blob_sha": "2c77dfcbd1037ce2473abf2e6b72e2551e8b398c",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/README.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/01-ORIGIN-AND-THESIS.md",
+          "blob_sha": "908fec8139b3892ca3ea81d216b93df5a1d0b1bc",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/01-ORIGIN-AND-THESIS.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/SCIENTIFIC-MAP.md",
+          "blob_sha": "f021301133b7ae32c8af132f1f1f0370f4dd2c41",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/SCIENTIFIC-MAP.md"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Mathematical design and canonical source; this public exhibit does not execute Formula."
+    },
+    {
+      "id": "creator-history-formula-math",
+      "title": "Formula mathematics: Q69, pattern ranking and governance",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Scientific Research",
+      "file": "evidence/creator-journey/formula-math.html",
+      "summary": "The canonical mathematical chapter records bounded Q69 normalization, a 16×6 state window, feature ranking, eligibility, evidence gating and resource conservation.",
+      "project_ids": [
+        "repo::Leeway-formula-live",
+        "repo::LeeWay-Standards"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/02-MATHEMATICS.md",
+          "blob_sha": "82134c722d6717675ee39d4b2df24a27e296eb90",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/02-MATHEMATICS.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/SCIENTIFIC-MAP.md",
+          "blob_sha": "f021301133b7ae32c8af132f1f1f0370f4dd2c41",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/SCIENTIFIC-MAP.md"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Mathematical specification only; no claim of proof or independent execution from this page."
+    },
+    {
+      "id": "creator-history-formula-experiments",
+      "title": "Formula experiments: measured results, failed hypotheses and repairs",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Scientific Research",
+      "file": "evidence/creator-journey/formula-experiments.html",
+      "summary": "The public scientific evidence ledger reports bounded experiments, including an 11.18× VRAM working-set reduction, while documenting unmet targets and rejected methods.",
+      "project_ids": [
+        "repo::Leeway-formula-live",
+        "repo::LeeWay-Edge-GPU"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/EVIDENCE-STATUS.md",
+          "blob_sha": "9950cc13b816ca0c859443432a32a360a757aa5d",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/EVIDENCE-STATUS.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/FAILURES-AND-REPAIRS.md",
+          "blob_sha": "3a1efff7e7f276e5dbda3f81fa857143923d47f0",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/FAILURES-AND-REPAIRS.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/SCIENTIFIC-MAP.md",
+          "blob_sha": "f021301133b7ae32c8af132f1f1f0370f4dd2c41",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/SCIENTIFIC-MAP.md"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Source-reported historical experiments; independent replication and current runtime qualification remain separate."
+    },
+    {
+      "id": "creator-history-method",
+      "title": "The engineering method: repeat, repair, prove and continue",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Education",
+      "file": "evidence/creator-journey/method.html",
+      "summary": "LeeWay’s public story explains a repair-first engineering loop and distinguishes evidence, tests, source publication and production acceptance.",
+      "project_ids": [
+        "repo::LeeWay-Standards",
+        "repo::LeeWay-Engineering",
+        "repo::RapidWebDev"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-story.html",
+          "blob_sha": "daebf47f5b445099d12238e957f5dce761100a77",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-story.html"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "README.md",
+          "blob_sha": "4ded283a6ae2e17eb730884812f0b1e9c5aebb09",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Public educational summary; private Engineering repository records are not reproduced."
+    },
+    {
+      "id": "creator-history-skills",
+      "title": "Agent Skills Matrix: modular capabilities and open-source lineage",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Capabilities",
+      "file": "evidence/creator-journey/skills.html",
+      "summary": "The public October recovery snapshot lists 499 portable skills, 44 legacy entries, protocol-listed tools and bounded operational capability tests; skills are composable, not automatic execution grants.",
+      "project_ids": [
+        "repo::LeeWay-Agent-Skills"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Agent-Skills",
+          "revision": "28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda",
+          "path": "README.md",
+          "blob_sha": "16dad89fbfc7b7c77b9691ccc0d6dc21c23dfd71",
+          "url": "https://github.com/4citeB4U/LeeWay-Agent-Skills/blob/28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Agent-Skills",
+          "revision": "28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda",
+          "path": "config/ecosystem-capability-recovery-v1.json",
+          "blob_sha": "b0b5161c2de846e2ae91d859b1668baba972754e",
+          "url": "https://github.com/4citeB4U/LeeWay-Agent-Skills/blob/28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda/config/ecosystem-capability-recovery-v1.json"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Agent-Skills",
+          "revision": "28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda",
+          "path": "config/open-source-lineage-v1.json",
+          "blob_sha": "7dccb8970717cf7117ec3b99dc1d7663c28798a7",
+          "url": "https://github.com/4citeB4U/LeeWay-Agent-Skills/blob/28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda/config/open-source-lineage-v1.json"
+        }
+      ],
+      "historical_period": "2026-10-01",
+      "claim_boundary": "Dated source inventory—not a count of currently verified live tools or a license transfer."
+    },
+    {
+      "id": "creator-history-runtime",
+      "title": "Runtime Fabric: the move to device-independent execution",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Runtime",
+      "file": "evidence/creator-journey/runtime.html",
+      "summary": "The public Standards architecture establishes Runtime Fabric as persistent execution authority and shows why source hosting, optional devices and live work must be separate.",
+      "project_ids": [
+        "repo::Leeway-Runtime-Fabric",
+        "repo::LeeWay-Standards",
+        "repo::LeeWay-Production-Final-Execution-Layer"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "standards/leeway-ecosystem-authority.v1.json",
+          "blob_sha": "aa58d8c87096ac77e46eca2c5aa90962d3a8b66d",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/standards/leeway-ecosystem-authority.v1.json"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Production-Final-Execution-Layer",
+          "revision": "1aa44ec6974958e09e14100c443f44f4433ba1dc",
+          "path": "README.md",
+          "blob_sha": "1c6df3972bc8b3900902c0a0858ff47eb874efc3",
+          "url": "https://github.com/4citeB4U/LeeWay-Production-Final-Execution-Layer/blob/1aa44ec6974958e09e14100c443f44f4433ba1dc/README.md"
+        }
+      ],
+      "historical_period": "2026-08 to 2026-12",
+      "claim_boundary": "Public architecture and Creator-directed target; no private Runtime code, host configuration, or full production qualification claimed."
+    },
+    {
+      "id": "creator-history-compute",
+      "title": "LeeWay logical GPU and CPU Matrix: governed resource orchestration",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Compute",
+      "file": "evidence/creator-journey/compute.html",
+      "summary": "LeeWay Edge GPU documents a shared product interface, a model graph, resource admission and hardware-specific adapters; the Creator’s scalable CPU Matrix direction is a target, not a benchmark.",
+      "project_ids": [
+        "repo::LeeWay-Edge-GPU",
+        "repo::Leeway-formula-live"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Edge-GPU",
+          "revision": "6afe632fb3051f89049ba0072e9479e96dd54c22",
+          "path": "README.md",
+          "blob_sha": "3d3dc99bff6c3d9d9f81e705118e016eb167d4b9",
+          "url": "https://github.com/4citeB4U/LeeWay-Edge-GPU/blob/6afe632fb3051f89049ba0072e9479e96dd54c22/README.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/SCIENTIFIC-MAP.md",
+          "blob_sha": "f021301133b7ae32c8af132f1f1f0370f4dd2c41",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/SCIENTIFIC-MAP.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-formula-live",
+          "revision": "d261796f2698258922952d868b6f226030d64391",
+          "path": "docs/EVIDENCE-STATUS.md",
+          "blob_sha": "9950cc13b816ca0c859443432a32a360a757aa5d",
+          "url": "https://github.com/4citeB4U/Leeway-formula-live/blob/d261796f2698258922952d868b6f226030d64391/docs/EVIDENCE-STATUS.md"
+        }
+      ],
+      "historical_period": "2026-10 to 2026-12",
+      "claim_boundary": "Public source and architecture; real cross-platform, CPU Matrix scaling and inference require measured qualification."
+    },
+    {
+      "id": "creator-history-models",
+      "title": "Model Hub: one catalog, multiple model capabilities",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Compute",
+      "file": "evidence/creator-journey/models.html",
+      "summary": "The Model Hub separated model discovery from activation and live inference and documents a five-identity catalog with a repair for treating static hosting as an inference endpoint.",
+      "project_ids": [
+        "repo::LeeWay-Model-Hub",
+        "repo::LeeWay-Edge-GPU"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Model-Hub",
+          "revision": "13c474df2e3c70c10c196e44e3224931ef22ad98",
+          "path": "README.md",
+          "blob_sha": "ef4d3862d027fd7aeba9eb2dc19543d3a7af199d",
+          "url": "https://github.com/4citeB4U/LeeWay-Model-Hub/blob/13c474df2e3c70c10c196e44e3224931ef22ad98/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Edge-GPU",
+          "revision": "6afe632fb3051f89049ba0072e9479e96dd54c22",
+          "path": "README.md",
+          "blob_sha": "3d3dc99bff6c3d9d9f81e705118e016eb167d4b9",
+          "url": "https://github.com/4citeB4U/LeeWay-Edge-GPU/blob/6afe632fb3051f89049ba0072e9479e96dd54c22/README.md"
+        }
+      ],
+      "historical_period": "2026-10-21 and later",
+      "claim_boundary": "Historical source and design; no claim of five live models or provider-independent production inference."
+    },
+    {
+      "id": "creator-history-continuum",
+      "title": "Continuum and the Storage Matrix: persistence and recovery",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Runtime",
+      "file": "evidence/creator-journey/continuum.html",
+      "summary": "Continuum’s dedicated source home preserves the original authority, UI and adapters while keeping private databases and real durable integration out of the public repository.",
+      "project_ids": [
+        "repo::LeeWay-Continuum",
+        "repo::Leeway-Digital-Brain-Diagnostincs-pkg"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Continuum",
+          "revision": "01743fb9f843efdb89906cb1dcea904a2a6aa296",
+          "path": "README.md",
+          "blob_sha": "58773d13f6b440022651d9075183714ca6b2e33e",
+          "url": "https://github.com/4citeB4U/LeeWay-Continuum/blob/01743fb9f843efdb89906cb1dcea904a2a6aa296/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        },
+        {
+          "repository": "4citeB4U/Leeway-Digital-Brain-Diagnostincs-pkg",
+          "revision": "aed6a78c72272dc600dccb8da4e2fb3542b88c99",
+          "path": "README.md",
+          "blob_sha": "d21dccfcad17024050dc3a94f3a8fa4d66774126",
+          "url": "https://github.com/4citeB4U/Leeway-Digital-Brain-Diagnostincs-pkg/blob/aed6a78c72272dc600dccb8da4e2fb3542b88c99/README.md"
+        }
+      ],
+      "historical_period": "2026-10-26",
+      "claim_boundary": "Published source; live production persistence and recovery remain independently qualified tasks."
+    },
+    {
+      "id": "creator-history-brain",
+      "title": "Digital Brain: from research archive to governed knowledge projection",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Developer Tools",
+      "file": "evidence/creator-journey/brain.html",
+      "summary": "The original public evidence explorer and the November device-local distribution package represent different views of LeeWay knowledge: public history versus consent-governed device context.",
+      "project_ids": [
+        "repo::RapidWebDev",
+        "repo::Leeway-Digital-Brain-Diagnostincs-pkg"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-brain/data/estate-index.json",
+          "blob_sha": "88def4c22445606d68fbc14f529550bedb1f5511",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-brain/data/estate-index.json"
+        },
+        {
+          "repository": "4citeB4U/Leeway-Digital-Brain-Diagnostincs-pkg",
+          "revision": "aed6a78c72272dc600dccb8da4e2fb3542b88c99",
+          "path": "README.md",
+          "blob_sha": "d21dccfcad17024050dc3a94f3a8fa4d66774126",
+          "url": "https://github.com/4citeB4U/Leeway-Digital-Brain-Diagnostincs-pkg/blob/aed6a78c72272dc600dccb8da4e2fb3542b88c99/README.md"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-story.html",
+          "blob_sha": "daebf47f5b445099d12238e957f5dce761100a77",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-story.html"
+        }
+      ],
+      "historical_period": "2026-09 to 2026-11",
+      "claim_boundary": "Public documentation only; no private file access or device scan."
+    },
+    {
+      "id": "creator-history-consciousness",
+      "title": "Machine Consciousness: cognitive orchestration behind Agent Lee",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Agentic Systems",
+      "file": "evidence/creator-journey/consciousness.html",
+      "summary": "The October 26 migration documents an independent canonical source boundary for deterministic cognitive orchestration while preserving original providers.",
+      "project_ids": [
+        "repo::Machine-Consciousness",
+        "repo::Agent-Lee-The-Sum-of-All-Systems"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Machine-Consciousness",
+          "revision": "0758209430495d142b1e64ee6db1ba77376b46a6",
+          "path": "README.md",
+          "blob_sha": "9bfed07beb9846e93a7e120d83b83e3bd3965dcf",
+          "url": "https://github.com/4citeB4U/Machine-Consciousness/blob/0758209430495d142b1e64ee6db1ba77376b46a6/README.md"
+        },
+        {
+          "repository": "4citeB4U/Agent-Lee-The-Sum-of-All-Systems",
+          "revision": "1dca5d0b11226b7aabc0c9749f5d2273685010fa",
+          "path": "README.md",
+          "blob_sha": "d7bf199a0f02c49d31ba6a4d8458172320559824",
+          "url": "https://github.com/4citeB4U/Agent-Lee-The-Sum-of-All-Systems/blob/1dca5d0b11226b7aabc0c9749f5d2273685010fa/README.md"
+        }
+      ],
+      "historical_period": "2026-10-26",
+      "claim_boundary": "Source/migration documentation; no claim of human consciousness or complete end-to-end production."
+    },
+    {
+      "id": "creator-history-device",
+      "title": "Device Bridge and browser extension: the route to authorized devices",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Devices",
+      "file": "evidence/creator-journey/device.html",
+      "summary": "Device Bridge defines portable authorization and native execution; the extension release repository documents GitHub-recoverable browser distribution without becoming another authority.",
+      "project_ids": [
+        "repo::LEEWAY-DEVICE-BRIDGE",
+        "repo::LeeWay-Device-Bridge-Extension"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LEEWAY-DEVICE-BRIDGE",
+          "revision": "483c3d1a4b64cabcc67d8f1bc60fd15315eabd11",
+          "path": "README.md",
+          "blob_sha": "10e97c94b14a7282b301a629b8a709608e92b5dd",
+          "url": "https://github.com/4citeB4U/LEEWAY-DEVICE-BRIDGE/blob/483c3d1a4b64cabcc67d8f1bc60fd15315eabd11/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Device-Bridge-Extension",
+          "revision": "a4cbda87f593a81a83eaead308f692e6572e36db",
+          "path": "README.md",
+          "blob_sha": "d6e70088e47201e0f4e2dcf3729308e410336ade",
+          "url": "https://github.com/4citeB4U/LeeWay-Device-Bridge-Extension/blob/a4cbda87f593a81a83eaead308f692e6572e36db/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "standards/leeway-ecosystem-authority.v1.json",
+          "blob_sha": "aa58d8c87096ac77e46eca2c5aa90962d3a8b66d",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/standards/leeway-ecosystem-authority.v1.json"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Source and distribution design; no claim that all devices are currently connected, qualified or approved."
+    },
+    {
+      "id": "creator-history-voice",
+      "title": "Voice Fabric: speech identity independent of the reasoning model",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Voice / Realtime",
+      "file": "evidence/creator-journey/voice.html",
+      "summary": "One governed speech interface separates response content, selected speaker, synthesis, interruptions and playback from the model producing text.",
+      "project_ids": [
+        "repo::LeeWay-Voice-Fabric",
+        "repo::Machine-Consciousness"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Voice-Fabric",
+          "revision": "1445228f868b15a40e114be15c974672de10f1a3",
+          "path": "README.md",
+          "blob_sha": "ad0f67c528e8e8d5d9c34208600acd8958b420f7",
+          "url": "https://github.com/4citeB4U/LeeWay-Voice-Fabric/blob/1445228f868b15a40e114be15c974672de10f1a3/README.md"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-story.html",
+          "blob_sha": "daebf47f5b445099d12238e957f5dce761100a77",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-story.html"
+        }
+      ],
+      "historical_period": "2026 source history",
+      "claim_boundary": "Public source and interface; physical acoustic qualification is not claimed."
+    },
+    {
+      "id": "creator-history-federation",
+      "title": "Federate Web: networking without a competing control plane",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Runtime",
+      "file": "evidence/creator-journey/federation.html",
+      "summary": "Federate Web is a governed network-of-networks projection, with the original Runtime, Formula and Device Bridge retaining their roles.",
+      "project_ids": [
+        "repo::Leeway-Federate-Web"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Leeway-Federate-Web",
+          "revision": "a408759252e17baac100753b4679dd3858e0c51d",
+          "path": "README.md",
+          "blob_sha": "75c036241f6c5c627fe0b79dcb0b92040fba73ea",
+          "url": "https://github.com/4citeB4U/Leeway-Federate-Web/blob/a408759252e17baac100753b4679dd3858e0c51d/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "standards/leeway-ecosystem-authority.v1.json",
+          "blob_sha": "aa58d8c87096ac77e46eca2c5aa90962d3a8b66d",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/standards/leeway-ecosystem-authority.v1.json"
+        }
+      ],
+      "historical_period": "2026-09 to 2026-12",
+      "claim_boundary": "Public source/project capabilities; live federation requires real qualification."
+    },
+    {
+      "id": "creator-history-proof-learning",
+      "title": "Veritas, Receipt Authority and Learning Ledger: evidence becomes knowledge",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Governance",
+      "file": "evidence/creator-journey/proof-learning.html",
+      "summary": "The Standards architecture and Learning Ledger source separate verification, evidence custody and eligible learning; successful source checks do not automatically produce production knowledge.",
+      "project_ids": [
+        "repo::LeeWay-Standards",
+        "repo::Receipt-Authority",
+        "repo::LeeWay-Learning-Ledger",
+        "repo::LeeWay-Production-Final-Execution-Layer"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Learning-Ledger",
+          "revision": "73b2e729bd2784e75f89fa71924783ca50853baf",
+          "path": "README.md",
+          "blob_sha": "baf1dc4b5aeaa06e6d5bd3a23244bbcfa20478b5",
+          "url": "https://github.com/4citeB4U/LeeWay-Learning-Ledger/blob/73b2e729bd2784e75f89fa71924783ca50853baf/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Production-Final-Execution-Layer",
+          "revision": "1aa44ec6974958e09e14100c443f44f4433ba1dc",
+          "path": "README.md",
+          "blob_sha": "1c6df3972bc8b3900902c0a0858ff47eb874efc3",
+          "url": "https://github.com/4citeB4U/LeeWay-Production-Final-Execution-Layer/blob/1aa44ec6974958e09e14100c443f44f4433ba1dc/README.md"
+        }
+      ],
+      "historical_period": "2026-10-27 to 2026-12",
+      "claim_boundary": "Public design and candidate state; no private receipts or self-issued Veritas claims."
+    },
+    {
+      "id": "creator-history-tablet-workforce",
+      "title": "Master Tablet and Digital Workforce: one human control surface",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Operations",
+      "file": "evidence/creator-journey/tablet-workforce.html",
+      "summary": "The Tablet source documents an integrated control surface, CRM, notebooks, command center, Workforce projection and authorized execution adapters.",
+      "project_ids": [
+        "repo::Leeway-Agent-Virtual-Tablet",
+        "repo::LeeWay-Digital-Workforce"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/Leeway-Agent-Virtual-Tablet",
+          "revision": "d69151ebee426a5b27f6732821e34565f7ed0b31",
+          "path": "README.md",
+          "blob_sha": "867fa1b2c75a9ba924e0a7db39fbfc4de76cedfc",
+          "url": "https://github.com/4citeB4U/Leeway-Agent-Virtual-Tablet/blob/d69151ebee426a5b27f6732821e34565f7ed0b31/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        }
+      ],
+      "historical_period": "2026-11-16 and later",
+      "claim_boundary": "Public Tablet source; workforce operational scale and complete native execution not claimed."
+    },
+    {
+      "id": "creator-history-world-studio",
+      "title": "LeeWay World Studio: presenting the ecosystem as a navigable world",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Business / Web",
+      "file": "evidence/creator-journey/world-studio.html",
+      "summary": "The World Studio website uses a central motherboard and navigable interactive worlds to communicate the larger ecosystem, while Rapid Web Develop remains the Creator’s evidence history.",
+      "project_ids": [
+        "repo::LEEWAY-INDUSTRUES-COM",
+        "repo::RapidWebDev"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LEEWAY-INDUSTRUES-COM",
+          "revision": "a813f5cf110203abd9abf1322d6102078a5f5c7f",
+          "path": "README.md",
+          "blob_sha": "cda05ce2f4fd742359b25d626e754d1ca454cb4d",
+          "url": "https://github.com/4citeB4U/LEEWAY-INDUSTRUES-COM/blob/a813f5cf110203abd9abf1322d6102078a5f5c7f/README.md"
+        },
+        {
+          "repository": "4citeB4U/RapidWebDev",
+          "revision": "29f15619ba3852cc7b8d7164b05e610f02fc6c6d",
+          "path": "leeway-application.manifest.json",
+          "blob_sha": "440c77d33f07fca55f22ed5cab188e0ca6d30313",
+          "url": "https://github.com/4citeB4U/RapidWebDev/blob/29f15619ba3852cc7b8d7164b05e610f02fc6c6d/leeway-application.manifest.json"
+        }
+      ],
+      "historical_period": "2026-11-30 and later",
+      "claim_boundary": "Public interactive prototype/source; no marketplace or backend production claims."
+    },
+    {
+      "id": "creator-history-final-production",
+      "title": "Operation Final Production: from components to qualified ecosystem",
+      "type": "Engineering History",
+      "date": "2026-12-18",
+      "group": "Operations",
+      "file": "evidence/creator-journey/final-production.html",
+      "summary": "The final-production direction integrates the prior systems under an evidence-based release gate, maintaining a public distinction between implemented source, tests, deployment and real acceptance.",
+      "project_ids": [
+        "repo::LeeWay-Production-Final-Execution-Layer",
+        "repo::LeeWay-Standards",
+        "repo::RapidWebDev"
+      ],
+      "evidence_state": "PUBLIC SOURCE HISTORY · RUNTIME NOT CERTIFIED",
+      "source_refs": [
+        {
+          "repository": "4citeB4U/LeeWay-Production-Final-Execution-Layer",
+          "revision": "1aa44ec6974958e09e14100c443f44f4433ba1dc",
+          "path": "README.md",
+          "blob_sha": "1c6df3972bc8b3900902c0a0858ff47eb874efc3",
+          "url": "https://github.com/4citeB4U/LeeWay-Production-Final-Execution-Layer/blob/1aa44ec6974958e09e14100c443f44f4433ba1dc/README.md"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "standards/leeway-ecosystem-authority.v1.json",
+          "blob_sha": "aa58d8c87096ac77e46eca2c5aa90962d3a8b66d",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/standards/leeway-ecosystem-authority.v1.json"
+        },
+        {
+          "repository": "4citeB4U/LeeWay-Standards",
+          "revision": "e6f6b66c5c0a132fb607f643abe420c2af341174",
+          "path": "Docs/architecture/leeway-kernel-fabric-architecture-standard.md",
+          "blob_sha": "d532cd4201fbf9c67e7a2c2d8713b2172c621464",
+          "url": "https://github.com/4citeB4U/LeeWay-Standards/blob/e6f6b66c5c0a132fb607f643abe420c2af341174/Docs/architecture/leeway-kernel-fabric-architecture-standard.md"
+        }
+      ],
+      "historical_period": "2026-12-18 public-history checkpoint",
+      "claim_boundary": "Creator-directed integration target; public source verified, production qualification not established by this exhibit."
     }
   ]
 }
